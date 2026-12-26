@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" alt="Eclipse logo" width="128" height="128"></p>
+<p align="center"><img src="assets/icon-mark.svg" alt="Eclipse logo" width="128" height="128"></p>
 
 <h1 align="center">Eclipse</h1>
 

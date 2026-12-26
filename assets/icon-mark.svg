@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Eclipse logo">
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="#002B36"/>
+  <!-- Full dark teal eclipse ring -->
+  <circle cx="80" cy="64" r="24" fill="none" stroke="#0a4f5c" stroke-width="4.5"/>
+  <!-- Neural network edges (Layer 1 -> Layer 2 -> Layer 3) -->
+  <g stroke="#3a7a7a" stroke-width="2.5" stroke-linecap="round">
+    <!-- L1 to L2 -->
+    <line x1="22" y1="42" x2="38" y2="28"/>
+    <line x1="22" y1="42" x2="38" y2="52"/>
+    <line x1="22" y1="64" x2="38" y2="52"/>
+    <line x1="22" y1="64" x2="38" y2="76"/>
+    <line x1="22" y1="86" x2="38" y2="76"/>
+    <line x1="22" y1="86" x2="38" y2="100"/>
+    <!-- L2 to L3 -->
+    <line x1="38" y1="28" x2="58" y2="30"/>
+    <line x1="38" y1="28" x2="58" y2="52"/>
+    <line x1="38" y1="52" x2="58" y2="30"/>
+    <line x1="38" y1="52" x2="58" y2="52"/>
+    <line x1="38" y1="52" x2="58" y2="76"/>
+    <line x1="38" y1="76" x2="58" y2="52"/>
+    <line x1="38" y1="76" x2="58" y2="76"/>
+    <line x1="38" y1="76" x2="58" y2="98"/>
+    <line x1="38" y1="100" x2="58" y2="76"/>
+    <line x1="38" y1="100" x2="58" y2="98"/>
+  </g>
+  <!-- Highlight edges -->
+  <g stroke="#93A1A1" stroke-width="2.5" stroke-linecap="round">
+    <line x1="22" y1="64" x2="38" y2="52"/>
+    <line x1="22" y1="64" x2="38" y2="76"/>
+    <line x1="58" y1="30" x2="72" y2="41"/>
+    <line x1="58" y1="98" x2="72" y2="87"/>
+  </g>
+  <!-- Layer 1 nodes -->
+  <circle cx="22" cy="42" r="4.5" fill="#3a7a7a"/>
+  <circle cx="22" cy="64" r="5" fill="#93A1A1"/>
+  <circle cx="22" cy="86" r="4.5" fill="#3a7a7a"/>
+  <!-- Layer 2 nodes -->
+  <circle cx="38" cy="28" r="4.5" fill="#3a7a7a"/>
+  <circle cx="38" cy="52" r="4.5" fill="#3a7a7a"/>
+  <circle cx="38" cy="76" r="4.5" fill="#3a7a7a"/>
+  <circle cx="38" cy="100" r="4.5" fill="#3a7a7a"/>
+  <!-- Layer 3 nodes (fg gray) -->
+  <circle cx="58" cy="30" r="5" fill="#93A1A1"/>
+  <circle cx="58" cy="52" r="5" fill="#93A1A1"/>
+  <circle cx="58" cy="76" r="5" fill="#93A1A1"/>
+  <circle cx="58" cy="98" r="5" fill="#93A1A1"/>
+  <!-- Right: Bold mint eclipse crescent overlapping the ring -->
+  <path fill="#5FFFBF" d="M 74 37 A 28 28 0 1 1 74 91 A 20 27 0 1 0 74 37 Z"/>
+</svg>

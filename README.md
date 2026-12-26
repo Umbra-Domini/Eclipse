@@ -4,6 +4,7 @@
 
 <p align="center">A Chrome extension that turns an AI chat tab into a coding agent.</p>
 
+> [!CAUTION]
 > **Made by UmbraDomini. This is a showcase only.** Eclipse started as a concept, to see if the idea would work. It cannot be open sourced, because automating AI chat websites goes against the terms of service of the companies that run them. There is no download.
 
 ![Eclipse next to Gemini after creating a README through the relay](assets/relay.png)

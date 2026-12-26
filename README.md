@@ -5,7 +5,7 @@
 <p align="center">A minimal Claude Code style coding agent, built as a Chrome extension.</p>
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="Eclipse dashboard with the task box, project sidebar and Files and Diff tabs" width="100%">
+  <img src="screenshot.png" alt="Eclipse dashboard with the task box, project sidebar and Files and Diff tabs" width="100%">
 </p>
 
 ## What it does
